@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c6q6vkb6wj6ji"]
+
+[ext_resource type="Script" uid="uid://2eaidc20335p" path="res://parser.gd" id="1_yw5qc"]
+
+[node name="Control" type="Control" unique_id=645509998]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=283973664]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24, 0.24, 0.24, 1)
+
+[node name="TextReadOnly" type="TextEdit" parent="ColorRect" unique_id=861196498]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -320.0
+offset_right = -60.0
+offset_bottom = -64.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1856561561]
+custom_minimum_size = Vector2(128, 64)
+layout_mode = 0
+offset_left = 96.0
+offset_top = 64.0
+offset_right = 253.0
+offset_bottom = 128.0
+
+[node name="OptionButton" type="OptionButton" parent="ColorRect/VBoxContainer" unique_id=379498806]
+layout_mode = 2
+selected = 0
+item_count = 2
+popup/item_0/text = "Sample tables"
+popup/item_0/id = 0
+popup/item_0/separator = true
+popup/item_1/text = "UN Member States"
+popup/item_1/id = 1
+
+[node name="Node2D" type="Node" parent="." unique_id=853314222]
+script = ExtResource("1_yw5qc")
